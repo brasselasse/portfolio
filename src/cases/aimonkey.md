@@ -10,7 +10,7 @@ url: https://www.aimonkey.se
 cover: /img/aimonkey-omslag.webp
 coverAlt: AImonkeys startsida på dator och mobil
 seoTitle: "AImonkey – svensk AI-guide byggd i Webflow"
-seoDescription: "Case: AImonkey, en svensk guide till AI med promptgenerator. Idé, design, bygge i Webflow, SEO och drift – nästan 5 000 % fler visningar i Google på åtta månader."
+seoDescription: "Case: AImonkey, en svensk guide till AI med promptgenerator. Idé, design, bygge i Webflow, SEO och drift – över 5 000 % fler visningar i Google på åtta månader."
 order: 1
 flagship: true
 chart: [aimonkey-search, aimonkey-ai]
@@ -91,17 +91,17 @@ AI:n publicerar aldrig själv. Jag är redaktör och produktägare – Claude ä
 
 ## Åtta månader in
 
-Sajten har varit live i drygt åtta månader. Innehållsbasen arbetar varje dag – och synligheten i Google har ökat med nästan 5 000 %.
+Sajten har varit live i drygt åtta månader. Innehållsbasen arbetar varje dag – och synligheten i Google har ökat med över 5 000 %.
 
 ### Tidiga signaler
 
-- **+4 829 % visningar** i Google de senaste fyra veckorna jämfört med de fyra första hela veckorna. Klicken ökade med **3 888 %** under samma period.
-- **Snittposition 10,2** de senaste fyra veckorna, ned från 18,1 i början av augusti – sajten ligger i gränslandet till Googles förstasida, och på mobilen redan där (8,9 sett över hela perioden).
+- **+5 680 % visningar** i Google de senaste fyra veckorna jämfört med de fyra första hela veckorna. Klicken ökade med **5 012 %** under samma period.
+- **Snittposition 9,8** de senaste fyra veckorna, ned från 18,1 i början av augusti – sajten har tagit sig in på Googles förstasida, och på mobilen ligger snittet på 8,7 sett över hela perioden.
 - **Rätt publik:** 95&nbsp;% av visningarna kommer från Sverige.
-- Topp tio på breda sökord: **”grok”** (plats 7,6), **”vilken ai är bäst”** (7,6), **”gemini”** (7,8) och **”cursor”** (8,9), via [Grok-guiden](https://www.aimonkey.se/ai-verktyg/grok) och [verktygsöversikten](https://www.aimonkey.se/ai-verktyg) – som ensam står för en femtedel av sajtens klick.
-- [Gratis eller betald AI?](https://www.aimonkey.se/artiklar/gratis-eller-betald-ai-nyborjare) rankar på plats 6,1, och [LinkedIn-mallen](https://www.aimonkey.se/ai-mallar/optimera-din-linkedin-profil-med-ai-den-kompletta-guiden-2026) får över 5&nbsp;% av dem som ser den i sök att klicka – åtta gånger sajtens snitt.
-- [Promptgeneratorn](https://www.aimonkey.se/promptgeneratorn) – sajtens eget verktyg – klickas av 2,4&nbsp;% av dem som ser den i sök, mer än tre gånger sajtens snitt.
-- Den strukturerade datan fungerar: **recensionsstjärnor** har visats vid 6&nbsp;% av alla visningar i sökresultaten.
+- Topp tio på breda sökord: **”grok”** (plats 7,6), **”vilken ai är bäst”** (7,4), **”gemini”** (7,9) och **”cursor”** (8,9), via [Grok-guiden](https://www.aimonkey.se/ai-verktyg/grok) och [verktygsöversikten](https://www.aimonkey.se/ai-verktyg) – som ensam står för nästan en femtedel av sajtens klick.
+- [Gratis eller betald AI?](https://www.aimonkey.se/artiklar/gratis-eller-betald-ai-nyborjare) rankar på plats 6,1, och [LinkedIn-mallen](https://www.aimonkey.se/ai-mallar/optimera-din-linkedin-profil-med-ai-den-kompletta-guiden-2026) får över 5&nbsp;% av dem som ser den i sök att klicka – över sju gånger sajtens snitt.
+- [Promptgeneratorn](https://www.aimonkey.se/promptgeneratorn) – sajtens eget verktyg – klickas av 2,5&nbsp;% av dem som ser den i sök, mer än tre gånger sajtens snitt.
+- Den strukturerade datan fungerar: **recensionsstjärnor** har visats vid drygt 5&nbsp;% av alla visningar i sökresultaten.
 
 ### Syns i AI-svaren
 

@@ -17,7 +17,7 @@ const pw = W - L - R, ph = H - T - B;
 // Staplarna ritas som index (start = 100) så att de alltid börjar vid noll.
 const idx = (w: Week) => w.change + 100;
 const max = Math.max(...data.weeks.map(idx));
-const step = 500;
+const step = max > 10000 ? 2000 : max > 4000 ? 1000 : 500;
 const ymax = Math.ceil((max * 1.08) / step) * step; // luft ovanför för etiketten
 const grid = Array.from({ length: ymax / step + 1 }, (_, i) => i * step);
 const n = data.weeks.length, slot = pw / n, bw = slot - 4;
