@@ -107,10 +107,11 @@ Sajten har varit live i drygt åtta månader. Innehållsbasen arbetar varje dag 
 
 Google visar allt oftare AI-genererade svar högst upp i sökresultatet. Där behöver innehållet vara tydligt nog att citeras – och det är det.
 
-- **+1 150 % visningar i Googles AI-svar** de senaste fyra veckorna jämfört med de fyra första hela veckorna i maj och juni.
+- **+2 684 % visningar i Googles AI-svar** de senaste fyra veckorna jämfört med de fyra första hela veckorna i maj och juni. Klicken från AI-svaren ökade med **1 425 %**.
 - AI-svaren motsvarar nu **14 %** av sajtens vanliga synlighet i Google, upp från 4 % i början av augusti.
-- **Ordlistan citeras gärna:** AI-termerna står för 27 % av visningarna i AI-svaren, mot 22 % i vanlig sökning. Korta, tydliga definitioner är precis vad AI-svaren plockar upp.
-- [Verktygsöversikten](https://www.aimonkey.se/ai-verktyg) är den enskilda sida som syns mest även här, med drygt en femtedel av AI-visningarna.
+- **AI-svaren ger klick:** 1,7&nbsp;% av dem som ser AIMonkey i ett AI-svar klickar sig vidare – mer än dubbelt så ofta som i vanlig sökning.
+- [Verktygsöversikten](https://www.aimonkey.se/ai-verktyg) är den enskilda sida som syns mest även här, med en fjärdedel av AI-visningarna. Artiklarna står tillsammans för ytterligare en tredjedel.
+- [Promptgeneratorn](https://www.aimonkey.se/promptgeneratorn) klickas av nästan 6&nbsp;% av dem som ser den i ett AI-svar.
 - 97&nbsp;% av AI-visningarna kommer från Sverige.
 
 ### Härnäst

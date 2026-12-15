@@ -1,13 +1,16 @@
 {
   "source": "Google Search Console, generativ AI",
-  "period": "18 maj – 31 okt 2026",
+  "period": "18 maj – 12 dec 2026",
   "relative": true,
   "lastComplete": true,
   "title": "Visningar i Googles AI-svar per vecka, jämfört med starten",
   "baselineNote": "snittet för de fyra första hela veckorna = 0 %",
   "summary": [
     {
-      "text": "+1 150 % AI-visningar"
+      "text": "+2 684 % AI-visningar"
+    },
+    {
+      "text": "+1 425 % klick"
     }
   ],
   "weeks": [
@@ -129,6 +132,36 @@
     {
       "week": "2026-10-25 - 2026-10-31",
       "change": 1576,
+      "position": null
+    },
+    {
+      "week": "2026-11-01 - 2026-11-07",
+      "change": 1706,
+      "position": null
+    },
+    {
+      "week": "2026-11-08 - 2026-11-14",
+      "change": 1956,
+      "position": null
+    },
+    {
+      "week": "2026-11-15 - 2026-11-21",
+      "change": 2345,
+      "position": null
+    },
+    {
+      "week": "2026-11-22 - 2026-11-28",
+      "change": 1714,
+      "position": null
+    },
+    {
+      "week": "2026-11-29 - 2026-12-05",
+      "change": 2524,
+      "position": null
+    },
+    {
+      "week": "2026-12-06 - 2026-12-12",
+      "change": 4155,
       "position": null
     }
   ]
